@@ -2,12 +2,15 @@ cff-version: 1.2.0
 title: "ARI-AgroBench: Agri-Robustness Index (ARI) and AgroBench Benchmark"
 message: "If you use this software, please cite it. If you reference the method in a publication, please also cite the accompanying manuscript."
 type: software
+
 authors:
   - family-names: "Zarrouk"
     given-names: "Yassine"
+
 year-released: 2026
 repository-code: "https://github.com/yassineza77/ARI-agrobench"
 license: "MIT"
+
 keywords:
   - "robustness"
   - "object detection"
@@ -15,24 +18,22 @@ keywords:
   - "corruption"
   - "image distortion"
 
-
-
 preferred-citation:
   type: article
-  title: "Agro-Robustness Index (ARI): A Normalized Robustness Metric for Object Detectors Under Agriculture Calibrated Corruptions"
   authors:
     - family-names: "Zarrouk"
       given-names: "Yassine"
-    - family-names: "khallou"
-      given-names: "abdelhak"
+    - family-names: "Khallou"
+      given-names: "Abdelhak"
     - family-names: "Bourhaleb"
       given-names: "Mohammed"
-    - family-names: "Rahmoun"
+    - family-names: "Rahmoune"
       given-names: "Mohammed"
-    - family-names: "Hamdaoui"
-      given-names: "Hajar"
     - family-names: "Hachami"
       given-names: "Khalid"
+  title: "AgroBench and ARI: A reproducible method for robustness evaluation of agricultural object detectors"
+  journal: "MethodsX"
+  volume: 17
+  pages: "104068"
   year: 2026
-  journal: "Machine Learning with Applications"
-  note: "Manuscript under review"
+  doi: "10.1016/j.mex.2026.104068"

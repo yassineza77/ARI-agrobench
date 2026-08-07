@@ -75,10 +75,13 @@ If you used the methodology/metric of this work, please cite the manuscript:
 
 ```bibtex
 @article{Zarrouk2026ARI_Manuscript,
-  author  = {Zarrouk, Yassine and Khallou, Abdelhak and Bourhaleb, Mohammed and Rahmoun, Mohammed and Hamdaoui, Hajar and Hacham, Khalid},
-  title   = {Agro-Robustness Index (ARI): A Normalized Robustness Metric for Object Detectors Under Agriculture Calibrated Corruptions},
+  author  = {Zarrouk, Yassine and Khallou, Abdelhak and Bourhaleb, Mohammed and Rahmoune, Mohammed and Hachami, Khalid},
+  title   = {AgroBench and ARI: A reproducible method for robustness evaluation of agricultural object detectors},
+  journal = {MethodsX},
+  volume  = {17},
+  pages   = {104068},
   year    = {2026},
-  note    = {Manuscript under review}
+  doi     = {10.1016/j.mex.2026.104068}
 }
 ```
 

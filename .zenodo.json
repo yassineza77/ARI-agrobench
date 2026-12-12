@@ -1,0 +1,14 @@
+{
+  "title": "ARI-AgroBench v1.3.0 — Agricultural object detector robustness under field-relevant image corruptions",
+  "upload_type": "software",
+  "version": "1.3.0",
+  "creators": [{"name": "Zarrouk, Yassine"}],
+  "description": "Historical detector training and evaluation implementation, setup utilities, frozen protocol, per-seed training histories and aggregate results for 624 corruptions and one clean condition. Some provenance records are public derivatives with local paths removed. Images, model binaries and raw predictions are excluded.",
+  "license": "mit",
+  "keywords": ["object detection", "agriculture", "robustness", "AgroBench", "ARI"],
+  "related_identifiers": [
+    {"identifier": "10.1016/j.mex.2026.104068", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.21845221", "relation": "isNewVersionOf", "scheme": "doi"},
+    {"identifier": "https://github.com/yassineza77/ARI-agrobench", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

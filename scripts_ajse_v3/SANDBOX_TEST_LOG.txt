@@ -1,0 +1,58 @@
+test_empty_prediction (test_common_evaluator.TestCommon.test_empty_prediction) ... ERROR
+test_perfect_prediction (test_common_evaluator.TestCommon.test_perfect_prediction) ... ERROR
+test_config_fingerprint (test_frozen_training.FrozenTests.test_config_fingerprint) ... ok
+test_configs (test_frozen_training.FrozenTests.test_configs) ... ok
+test_d4 (test_frozen_training.FrozenTests.test_d4) ... ok
+test_group_split_and_steps (test_frozen_training.FrozenTests.test_group_split_and_steps) ... ok
+test_paths (test_frozen_training.FrozenTests.test_paths) ... ok
+test_fog (test_phase3_protocol.Tests.test_fog) ... ok
+test_grid (test_phase3_protocol.Tests.test_grid) ... ok
+test_invalid (test_phase3_protocol.Tests.test_invalid) ... ok
+test_metrics (test_phase3_protocol.Tests.test_metrics) ... ok
+test_png_and_randomness (test_phase3_protocol.Tests.test_png_and_randomness) ... ok
+test_incomplete_run (test_phase3d.Tests.test_incomplete_run) ... ok
+test_inventory_and_tampering (test_phase3d.Tests.test_inventory_and_tampering) ... ok
+test_selection (test_phase3d.Tests.test_selection) ... ok
+test_coco_parity_if_available (test_remaining_protocol.Tests.test_coco_parity_if_available) ... skipped 'pycocotools unavailable'
+test_duplicate_prediction (test_remaining_protocol.Tests.test_duplicate_prediction) ... ok
+test_empty (test_remaining_protocol.Tests.test_empty) ... ok
+test_false_positive (test_remaining_protocol.Tests.test_false_positive) ... ok
+test_perfect (test_remaining_protocol.Tests.test_perfect) ... ok
+test_replica_ties (test_remaining_protocol.Tests.test_replica_ties) ... ok
+test_tau (test_remaining_protocol.Tests.test_tau) ... ok
+
+======================================================================
+ERROR: test_empty_prediction (test_common_evaluator.TestCommon.test_empty_prediction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/agv3package/scripts_ajse_v3/test_common_evaluator.py", line 19, in test_empty_prediction
+    m=make_metric(); m.update([pred],[gt]); self.assertAlmostEqual(float(m.compute()['map_50']),0.,places=5)
+  File "/tmp/agv3package/scripts_ajse_v3/unified_evaluator.py", line 15, in make_metric
+    return MeanAveragePrecision(box_format='xyxy',iou_type='bbox',backend='pycocotools',
+        iou_thresholds=[i/100 for i in range(50,96,5)],max_detection_thresholds=[1,10,AP_MAX_DETECTIONS])
+  File "/opt/pyvenv/lib/python3.13/site-packages/torchmetrics/detection/mean_ap.py", line 360, in __init__
+    raise ModuleNotFoundError(
+    ...<3 lines>...
+    )
+ModuleNotFoundError: `MAP` metric requires that `pycocotools` or `faster-coco-eval` installed. Please install with `pip install pycocotools` or `pip install faster-coco-eval` or `pip install torchmetrics[detection]`.
+
+======================================================================
+ERROR: test_perfect_prediction (test_common_evaluator.TestCommon.test_perfect_prediction)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/agv3package/scripts_ajse_v3/test_common_evaluator.py", line 13, in test_perfect_prediction
+    metric=make_metric(); metric.update([pred],[gt]); r=metric.compute()
+  File "/tmp/agv3package/scripts_ajse_v3/unified_evaluator.py", line 15, in make_metric
+    return MeanAveragePrecision(box_format='xyxy',iou_type='bbox',backend='pycocotools',
+        iou_thresholds=[i/100 for i in range(50,96,5)],max_detection_thresholds=[1,10,AP_MAX_DETECTIONS])
+  File "/opt/pyvenv/lib/python3.13/site-packages/torchmetrics/detection/mean_ap.py", line 360, in __init__
+    raise ModuleNotFoundError(
+    ...<3 lines>...
+    )
+ModuleNotFoundError: `MAP` metric requires that `pycocotools` or `faster-coco-eval` installed. Please install with `pip install pycocotools` or `pip install faster-coco-eval` or `pip install torchmetrics[detection]`.
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.668s
+
+FAILED (errors=2, skipped=1)
+PASS: 8 pixel permutations, 8 exact box mappings, area and per-channel pixel preservation, empty boxes, balanced schedule, duplicate detection.

@@ -1,0 +1,5 @@
+model,seed,retained_configuration,redundant_configuration,effective_configuration_equal,optimizer_groups_equal,optimizer_initial_lrs_equal,validation_history_equal,optimizer_update_history_equal,augmentation_history_equal,pretrained_weights_equal,duplicate_verified,baseline_run,warmup_run
+yolov8n,1004,baseline,warmup,True,True,True,True,True,True,True,True,[LOCAL_PATH_REMOVED],[LOCAL_PATH_REMOVED]
+yolo11n,1004,baseline,warmup,True,True,True,True,True,True,True,True,[LOCAL_PATH_REMOVED],[LOCAL_PATH_REMOVED]
+yolo11n,2026,baseline,warmup,True,True,True,True,True,True,True,True,[LOCAL_PATH_REMOVED],[LOCAL_PATH_REMOVED]
+yolo11n,3407,baseline,warmup,True,True,True,True,True,True,True,True,[LOCAL_PATH_REMOVED],[LOCAL_PATH_REMOVED]

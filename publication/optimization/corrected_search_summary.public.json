@@ -1,0 +1,69 @@
+{
+  "status": "completed",
+  "purpose": "exploratory_validation_configuration_selection",
+  "augmentation": "d4",
+  "epochs": 100,
+  "search_seed": 1004,
+  "confirmation_seeds": [
+    2026,
+    3407
+  ],
+  "nominal_search_configurations": 28,
+  "distinct_search_configurations": 26,
+  "redundant_configurations": [
+    {
+      "model": "yolo11n",
+      "experiment": "warmup"
+    },
+    {
+      "model": "yolov8n",
+      "experiment": "warmup"
+    }
+  ],
+  "shortlisted_distinct_configurations": 12,
+  "confirmation_runs": 24,
+  "corrected_inventory_records": 52,
+  "total_historical_runs": 54,
+  "new_training_runs_this_execution": [],
+  "mean_detector_AP50_pct": 82.13191578785579,
+  "mean_detector_AP5095_pct": 49.16210174560547,
+  "clean_AP50_gap_pp": 3.520615895589202,
+  "clean_AP5095_gap_pp": 5.769964059193924,
+  "selection_rule": "Highest mean validation AP50, then highest mean validation AP50-95, then experiment name.",
+  "partition_hashes": {
+    "train": "556bbb5012d2d81513f45591da929a947d2d008c8b1de01ddd2d72aeadee0593",
+    "val": "ff32286de4adf206ad5eb698635ea2205c37822aa8b41270ff94fd2bba1bed49",
+    "test": "8f2ec249bbcc4788dc66682fe754f1a13a2a1716c9f743034ab1c2a5922b1990"
+  },
+  "framework_hashes": {
+    "agrobench_metrics.py": "2807052d4c4a460cc06acd3bab308ea5c437a365df6f517adf3468536f5f2b66",
+    "benchmark_protocol.py": "014939a22ba5308656dee5c2250cd3a4308f7d2253f0a6f940e29e31ea389659",
+    "prepare_valset.py": "d787cc9bcc5f64ee339257505f67ba02aced5a54fe2e413c8fb4173656731610",
+    "provenance.py": "027896dc5dbd33bff0ecad170424a6f3197e65f0c461240033b6e225002eed7d",
+    "run_agrobench.py": "8afa908570b6a9984b703cc70827ecc5100b82d5c7434935cbb57bdd3e696dd0",
+    "train_faster_rcnn.py": "8779f407304a9b1f256cfdf10ad8aafa11fc5e1cf61f3f6987916651c7e39549",
+    "train_ultralytics.py": "1753cc309472284780cc99b991a7d8f57d122fc2187101e12faeecf3d254c022",
+    "unified_evaluator.py": "a6c726d90e9179bc60bdc1b0c6acac0d1f9cf35d9de6dedbf8b9cfad0ef433fe",
+    "validate_protocol.py": "d28f37b5a5ac592e02b5da72f7d359931ac0f20e4470a6e90fc180f9a625ba90"
+  },
+  "study_script_sha256": "41e95878955fa1116fc6efa018006319b757676a943ff23cae21c356b14e2232",
+  "environment": {
+    "python": "3.10.12",
+    "torch": "2.8.0.dev20250528+cu128",
+    "torchvision": "0.22.0.dev20250528+cu128",
+    "ultralytics": "8.3.173",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "pillow": "11.3.0",
+    "pycocotools": "2.0.10",
+    "torchmetrics": "1.9.0",
+    "albumentations": "2.0.8",
+    "opencv-python": "4.11.0.86",
+    "scikit-image": "0.25.2"
+  },
+  "original_reports": "[LOCAL_PATH_REMOVED]",
+  "corrected_reports": "[LOCAL_PATH_REMOVED]",
+  "test_performance_evaluated": false,
+  "official_framework_modified": false
+}

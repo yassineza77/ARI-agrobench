@@ -1,0 +1,17 @@
+# Compatibility candidates only. Use matched torch and torchvision builds.
+albumentations
+numpy
+opencv-python
+pandas
+pillow
+pycocotools
+scikit-image
+scipy
+torch
+torchmetrics
+torchvision
+ultralytics
+matplotlib
+pyyaml
+tqdm
+ultralytics-thop
